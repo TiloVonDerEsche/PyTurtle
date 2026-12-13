@@ -1,0 +1,20 @@
+from gturtle import *
+makeTurtle()
+forward(185)
+right(90)
+forward(185)
+left(180-45)
+forward(185/1.414214)
+left(90)
+forward(185/1.414214)
+left(90)
+forward(185/1.414214*2)
+left(135)
+forward(185)
+left(135)
+forward(185/1.414214*2)
+left(45+90)
+forward(185)
+hideTurtle()
+
+
